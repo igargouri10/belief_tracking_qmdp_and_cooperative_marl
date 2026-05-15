@@ -1,0 +1,169 @@
+{
+  "problem1_q1a": {
+    "drone_state": 12,
+    "b_target": 0.27272727272727276,
+    "b_other_one": 0.030303030303030304,
+    "closed_form_target": 0.2727272727272727,
+    "closed_form_other": 0.030303030303030304,
+    "sum": 1.0000000000000002
+  },
+  "problem1_q1b": {
+    "b_target_after_one_ping": 0.27272727272727276,
+    "b_target_after_5_misses": 6.350617597561356e-06,
+    "b_target_after_10_misses": 1.0754894964314953e-10,
+    "b_target_after_30_misses": 8.846184328472087e-30,
+    "entropy_after_one_ping": 2.897264494920239,
+    "entropy_after_30_misses": 3.1780538303479453
+  },
+  "problem1_q2a": {
+    "drone": [
+      1,
+      1
+    ],
+    "belief": {
+      "(2, 2)": 0.5,
+      "(4, 4)": 0.5
+    },
+    "qmdp_action": "down",
+    "qmdp_eq": {
+      "stay": -5.0,
+      "up": -5.0,
+      "down": -4.0,
+      "left": -5.0,
+      "right": -4.0
+    },
+    "belief_aware_action": "down",
+    "belief_aware_values": {
+      "stay": -5.0,
+      "up": -5.0,
+      "down": -4.0,
+      "left": -5.0,
+      "right": -4.0
+    }
+  },
+  "problem1_q2b": {
+    "H_trace": [
+      0.6931471805599453,
+      0.6931471805599453,
+      0.3250829733914482,
+      0.3250829733914482,
+      0.3250829733914482,
+      0.3250829733914482,
+      0.06586093594147822,
+      0.06586093594147822,
+      0.06586093594147822,
+      0.06586093594147822,
+      0.010400492177626185
+    ],
+    "actions": [
+      "init",
+      "right",
+      "down",
+      "left",
+      "up",
+      "right",
+      "down",
+      "left",
+      "up",
+      "right",
+      "down"
+    ],
+    "drone_trace": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "problem2_q1b": {
+    "good_indiv_bad_coord": {
+      "mean_first_joint_step": 27.382,
+      "median_first_joint_step": 25.0,
+      "fraction_arrived_by_step_15": 0.0,
+      "fraction_arrived_by_step_30": 0.603
+    },
+    "neither_learned": {
+      "mean_first_joint_step": 30.9654,
+      "median_first_joint_step": 31.0,
+      "fraction_arrived_by_step_15": 0.0,
+      "fraction_arrived_by_step_30": 0.0346
+    },
+    "fully_coordinated": {
+      "mean_first_joint_step": 10.0,
+      "median_first_joint_step": 10.0,
+      "fraction_arrived_by_step_15": 1.0,
+      "fraction_arrived_by_step_30": 1.0
+    }
+  },
+  "problem2_q2": {
+    "Q_table": [
+      [
+        -2,
+        10
+      ],
+      [
+        10,
+        -2
+      ]
+    ],
+    "u1": [
+      10,
+      10
+    ],
+    "u2": [
+      10,
+      10
+    ],
+    "individual_greedy_joint": [
+      0,
+      0
+    ],
+    "value_at_individual_greedy": -2,
+    "globally_optimal_joint": [
+      0.0,
+      1.0
+    ],
+    "value_at_global_optimum": 10,
+    "violates_IGM": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "noises": [
+    0.05,
+    0.15,
+    0.25,
+    0.35
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "max_steps": 40,
+  "drone": [
+    1,
+    1
+  ],
+  "survivor": [
+    4,
+    4
+  ],
+  "rows": [
+    {
+      "noise": 0.05,
+      "qmdp_success_rate": 0.85,
+      "info_success_rate": 1.0,
+      "qmdp_mean_steps": 11.2,
+      "info_mean_steps": 18.5,
+      "qmdp_std_steps": 12.106196760337244,
+      "info_std_steps": 2.819574435974337
+    },
+    {
+      "noise": 0.15,
+      "qmdp_success_rate": 0.0,
+      "info_success_rate": 0.95,
+      "qmdp_mean_steps": 40.0,
+      "info_mean_steps": 26.6,
+      "qmdp_std_steps": 0.0,
+      "info_std_steps": 7.774316690230725
+    },
+    {
+      "noise": 0.25,
+      "qmdp_success_rate": 0.0,
+      "info_success_rate": 0.7,
+      "qmdp_mean_steps": 40.0,
+      "info_mean_steps": 31.4,
+      "qmdp_std_steps": 0.0,
+      "info_std_steps": 7.631513611335565
+    },
+    {
+      "noise": 0.35,
+      "qmdp_success_rate": 0.0,
+      "info_success_rate": 0.3,
+      "qmdp_mean_steps": 40.0,
+      "info_mean_steps": 36.45,
+      "qmdp_std_steps": 0.0,
+      "info_std_steps": 6.256796304819264
+    }
+  ]
+}
